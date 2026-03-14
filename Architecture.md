@@ -2,11 +2,13 @@
 
 ## Диаграмма компонентов
 
-*Здесь будет диаграмма компонентов приложения*
+<img width="691" height="971" alt="components drawio" src="https://github.com/user-attachments/assets/1a2930b9-db23-442b-b0f8-06a810e6d60f" />
+
 
 ## Диаграмма деятельности (Activity Diagram)
 
-*Здесь будет диаграмма алгоритма выдачи рекомендаций*
+<img width="361" height="890" alt="activity drawio" src="https://github.com/user-attachments/assets/b2d84a3b-8e2b-4573-829f-2214b8b2b31a" />
+
 
 ## Описание компонентов
 
